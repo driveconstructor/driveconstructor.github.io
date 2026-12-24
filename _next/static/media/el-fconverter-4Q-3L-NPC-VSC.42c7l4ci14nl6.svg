@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200"
+  fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round">
+  <path d="M0 100H40"/>
+  <rect x="40" y="35" width="125" height="130"/>
+  <path d="M40 165L165 35"/>
+  <path d="M55 66c6.25 -13.33 18.75 -13.33 25 0s18.75 13.33 25 0" stroke-width="3"/>
+  <path d="M65 80L95 45M80 50L95 45V60" stroke-width="3"/>
+  <path d="M110 128.5h34M110 139.5h34" stroke-width="3"/>
+  <rect x="235" y="35" width="125" height="130"/>
+  <path d="M235 165L360 35"/>
+  <path d="M258 60.5h34M258 71.5h34" stroke-width="3"/>
+  <path d="M296 134c6.25 -13.33 18.75 -13.33 25 0s18.75 13.33 25 0" stroke-width="3"/>
+  <path d="M306 148L336 113M321 118L336 113V128" stroke-width="3"/>
+  <path d="M165 50H235M165 100H235M165 150H235"/>
+  <path d="M200 50V70M185 70h30M185 80h30M200 80V100"/>
+  <path d="M200 100V120M185 120h30M185 130h30M200 130V150"/>
+  <path d="M360 100H400"/>
+  <path transform="matrix(1.15 0 0 1.15 -1.61 -4.9)" d="M5.76 6H17.64L11.04 14.8C15.88 14.8 18.96 17.44 18.96 21.4C18.96 25.58 15.88 28 11.7 28C8.62 28 6.2 26.9 4.88 24.7M25.76 6V28H38.3" stroke-width="2.87" stroke-linecap="round"/>
+  <path transform="matrix(1.15 0 0 1.15 -58.39 -4.9)" d="M362.58 6H374.46L367.86 14.8C372.7 14.8 375.78 17.44 375.78 21.4C375.78 25.58 372.7 28 368.52 28C365.44 28 363.02 26.9 361.7 24.7M382.58 6V28H395.12" stroke-width="2.87" stroke-linecap="round"/>
+</svg>
