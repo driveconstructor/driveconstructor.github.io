@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"
+  fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round">
+  <path d="M0 100H34"/>
+  <path d="M34 100L73 176" stroke-dasharray="6 6"/>
+  <path d="M73 176H116"/>
+  <path d="M77 24H116"/>
+  <path d="M116 48H98V88H116M116 112H98V152H116"/>
+  <rect x="116" y="14" width="44" height="44"/>
+  <path d="M116 58L160 14"/>
+  <path d="M123 36l15 -15m-10 0h10v10M138 51l15 -15m-10 0h10v10" stroke-width="2"/>
+  <rect x="116" y="78" width="44" height="44"/>
+  <path d="M116 122L160 78"/>
+  <path d="M123 100l15 -15m-10 0h10v10M138 115l15 -15m-10 0h10v10" stroke-width="2"/>
+  <rect x="116" y="142" width="44" height="44"/>
+  <path d="M116 186L160 142"/>
+  <path d="M123 164l15 -15m-10 0h10v10M138 179l15 -15m-10 0h10v10" stroke-width="2"/>
+  <path d="M160 36H200"/>
+  <path d="M160 100H200"/>
+  <path d="M160 164H200"/>
+  <path d="M52.34 37V11L68.98 37V11" stroke-width="3" stroke-linecap="round"/>
+  <path d="M16.6 61.8L29.6 74.8M29.6 61.8L16.6 74.8M34.28 54H48.32L40.52 64.4C46.24 64.4 49.88 67.52 49.88 72.2C49.88 77.14 46.24 80 41.3 80C37.66 80 34.8 78.7 33.24 76.1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M18.52 192V166L6.04 184.2H23.72M35.16 166C41.14 166 44.52 171.98 44.52 179C44.52 186.02 41.14 192 35.16 192C29.18 192 25.8 186.02 25.8 179C25.8 171.98 29.18 166 35.16 166ZM38.02 185.24L46.08 194.08" stroke-width="3" stroke-linecap="round"/>
+</svg>

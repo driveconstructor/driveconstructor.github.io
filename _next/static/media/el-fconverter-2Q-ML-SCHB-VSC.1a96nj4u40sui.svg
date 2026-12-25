@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"
+  fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round">
+  <path d="M0 100H34"/>
+  <path d="M34 100L73 176" stroke-dasharray="6 6"/>
+  <path d="M73 176H116"/>
+  <path d="M77 24H116"/>
+  <path d="M116 48H98V88H116M116 112H98V152H116"/>
+  <rect x="116" y="14" width="44" height="44"/>
+  <path d="M116 58L160 14"/>
+  <rect x="116" y="78" width="44" height="44"/>
+  <path d="M116 122L160 78"/>
+  <rect x="116" y="142" width="44" height="44"/>
+  <path d="M116 186L160 142"/>
+  <path d="M160 36H200"/>
+  <path d="M160 100H200"/>
+  <path d="M160 164H200"/>
+  <path d="M52.34 37V11L68.98 37V11" stroke-width="3" stroke-linecap="round"/>
+  <path d="M16.6 61.8L29.6 74.8M29.6 61.8L16.6 74.8M34.28 54H48.32L40.52 64.4C46.24 64.4 49.88 67.52 49.88 72.2C49.88 77.14 46.24 80 41.3 80C37.66 80 34.8 78.7 33.24 76.1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M6.56 172.76C7.08 168.08 10.46 166 14.36 166C18.78 166 22.16 168.86 22.16 173.02C22.16 177.44 18.52 180.82 6.56 192H22.68M34.64 166C40.62 166 44 171.98 44 179C44 186.02 40.62 192 34.64 192C28.66 192 25.28 186.02 25.28 179C25.28 171.98 28.66 166 34.64 166ZM37.5 185.24L45.56 194.08" stroke-width="3" stroke-linecap="round"/>
+</svg>
